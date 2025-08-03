@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085043074539",
+    "project_id": "hopebridge-f3c90",
+    "storage_bucket": "hopebridge-f3c90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085043074539:android:fbe21fb28e78645f7765ae",
+        "android_client_info": {
+          "package_name": "com.example.hopebridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq205_mqQJUad4Kr7zeRMB7niz1P2pKQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
